@@ -3,6 +3,8 @@
 [김지현 @jihyukim](https://github.com/tamagoyakii) <br>
 [허남준 @nheo](https://github.com/nheo9143) <br>
 [채우석 @wochae](https://github.com/wochae) <br>
+[배재영 @jabae](https://github.com/pearpearB)
+[김동현 @donghyuk](https://github.com/reg0145)
 
 # Rules
 + [Coding Convention](https://github.com/tamagoyakii/minishell/wiki/Coding-Convention)
