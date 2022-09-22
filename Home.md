@@ -14,3 +14,4 @@
 + [0922](https://github.com/tamagoyakii/minishell/wiki/0922)
 
 # Design
++ [플로우 차트](https://www.figma.com/file/4Tcpga6SN5h4U62Z6jsdDV/minishell?node-id=0%3A1)
