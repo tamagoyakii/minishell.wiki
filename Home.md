@@ -1,5 +1,5 @@
 # Team
-### 물💧과 기름⛽️과 비누🧼와 승객 둘
+### 물💧과 기름⛽️과 비누🧼와 승객 둘🙋‍♀️🙋‍♂️
 [김지현 @jihyukim](https://github.com/tamagoyakii) <br>
 [허남준 @nheo](https://github.com/nheo9143) <br>
 [채우석 @wochae](https://github.com/wochae) <br>
