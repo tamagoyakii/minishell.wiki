@@ -21,6 +21,7 @@
         command => cmd
         index => i
         list => lst
+        result => res
         // 코드 작성하면서 추가 예정
         ```
     + `while`문에 `i`를 증가하면서 진행할 때는 다음과 같은 형식으로 작성
