@@ -19,7 +19,7 @@
         redirection => redir
         heredoc => hdoc
         command => cmd
-        index => i
+        iteration => i
         list => lst
         result => res
         // 코드 작성하면서 추가 예정
